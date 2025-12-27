@@ -1,0 +1,8 @@
+name: Grantor
+version: ${version}
+main: kr.astar.grantor.Grantor
+api-version: '1.21'
+authors: [ AS7AR ]
+website: https://grassproject.github.io
+commands:
+  권한부여:
